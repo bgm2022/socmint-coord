@@ -2,7 +2,7 @@
 
 Detects coordinated inauthentic activity and tracks misinformation narratives across X, Telegram and YouTube.
 
-Author: **Basu Chandra** (CTI & AI for cyber defence) · [LinkedIn](https://linkedin.com/in/basu-chandra) · License: MIT
+Author: **Basu Chandra** (CTI & AI for cyber defence) · [LinkedIn](https://linkedin.com/in/basu-chandra-1437b0199/) · License: MIT
 
 ![Report overview](docs/report-overview.png)
 
