@@ -1,0 +1,206 @@
+narrative_id,label,bucket,platform,count
+1,working / errors / throwing,2026-11-01,telegram,17
+1,working / errors / throwing,2026-11-01,x,9
+1,working / errors / throwing,2026-11-01,youtube,18
+1,working / errors / throwing,2026-11-02,telegram,19
+1,working / errors / throwing,2026-11-02,x,18
+1,working / errors / throwing,2026-11-02,youtube,15
+1,working / errors / throwing,2026-11-03,telegram,18
+1,working / errors / throwing,2026-11-03,x,18
+1,working / errors / throwing,2026-11-03,youtube,15
+1,working / errors / throwing,2026-11-04,telegram,18
+1,working / errors / throwing,2026-11-04,x,19
+1,working / errors / throwing,2026-11-04,youtube,17
+1,working / errors / throwing,2026-11-05,telegram,15
+1,working / errors / throwing,2026-11-05,x,17
+1,working / errors / throwing,2026-11-05,youtube,21
+1,working / errors / throwing,2026-11-06,telegram,19
+1,working / errors / throwing,2026-11-06,x,16
+1,working / errors / throwing,2026-11-06,youtube,16
+1,working / errors / throwing,2026-11-07,telegram,27
+1,working / errors / throwing,2026-11-07,x,16
+1,working / errors / throwing,2026-11-07,youtube,21
+11,central / solvent / fully compliant,2026-11-01,telegram,4
+11,central / solvent / fully compliant,2026-11-01,x,13
+11,central / solvent / fully compliant,2026-11-01,youtube,13
+11,central / solvent / fully compliant,2026-11-02,telegram,2
+11,central / solvent / fully compliant,2026-11-02,x,6
+11,central / solvent / fully compliant,2026-11-02,youtube,6
+11,central / solvent / fully compliant,2026-11-03,telegram,6
+11,central / solvent / fully compliant,2026-11-03,x,10
+11,central / solvent / fully compliant,2026-11-03,youtube,8
+11,central / solvent / fully compliant,2026-11-04,telegram,6
+11,central / solvent / fully compliant,2026-11-04,x,54
+11,central / solvent / fully compliant,2026-11-04,youtube,12
+11,central / solvent / fully compliant,2026-11-05,telegram,6
+11,central / solvent / fully compliant,2026-11-05,x,12
+11,central / solvent / fully compliant,2026-11-05,youtube,12
+11,central / solvent / fully compliant,2026-11-06,telegram,9
+11,central / solvent / fully compliant,2026-11-06,x,4
+11,central / solvent / fully compliant,2026-11-06,youtube,3
+11,central / solvent / fully compliant,2026-11-07,telegram,2
+11,central / solvent / fully compliant,2026-11-07,x,5
+11,central / solvent / fully compliant,2026-11-07,youtube,5
+0,monday / withdrawals / insiders,2026-11-03,telegram,13
+0,monday / withdrawals / insiders,2026-11-03,x,67
+0,monday / withdrawals / insiders,2026-11-03,youtube,10
+0,monday / withdrawals / insiders,2026-11-04,telegram,4
+0,monday / withdrawals / insiders,2026-11-04,x,47
+0,monday / withdrawals / insiders,2026-11-04,youtube,2
+5,came / outage / ceo,2026-11-01,telegram,4
+5,came / outage / ceo,2026-11-01,x,2
+5,came / outage / ceo,2026-11-01,youtube,2
+5,came / outage / ceo,2026-11-02,telegram,5
+5,came / outage / ceo,2026-11-02,x,2
+5,came / outage / ceo,2026-11-03,telegram,1
+5,came / outage / ceo,2026-11-03,x,3
+5,came / outage / ceo,2026-11-03,youtube,1
+5,came / outage / ceo,2026-11-04,telegram,1
+5,came / outage / ceo,2026-11-04,x,1
+5,came / outage / ceo,2026-11-04,youtube,2
+5,came / outage / ceo,2026-11-05,telegram,3
+5,came / outage / ceo,2026-11-05,x,1
+5,came / outage / ceo,2026-11-05,youtube,1
+5,came / outage / ceo,2026-11-06,telegram,5
+5,came / outage / ceo,2026-11-06,x,4
+5,came / outage / ceo,2026-11-06,youtube,4
+5,came / outage / ceo,2026-11-07,telegram,1
+5,came / outage / ceo,2026-11-07,x,2
+5,came / outage / ceo,2026-11-07,youtube,6
+9,rating agency / keeps outlook / stable,2026-11-01,telegram,1
+9,rating agency / keeps outlook / stable,2026-11-01,x,2
+9,rating agency / keeps outlook / stable,2026-11-01,youtube,2
+9,rating agency / keeps outlook / stable,2026-11-02,telegram,3
+9,rating agency / keeps outlook / stable,2026-11-02,x,3
+9,rating agency / keeps outlook / stable,2026-11-02,youtube,3
+9,rating agency / keeps outlook / stable,2026-11-03,telegram,2
+9,rating agency / keeps outlook / stable,2026-11-03,x,2
+9,rating agency / keeps outlook / stable,2026-11-03,youtube,4
+9,rating agency / keeps outlook / stable,2026-11-04,telegram,6
+9,rating agency / keeps outlook / stable,2026-11-04,x,2
+9,rating agency / keeps outlook / stable,2026-11-04,youtube,1
+9,rating agency / keeps outlook / stable,2026-11-05,telegram,1
+9,rating agency / keeps outlook / stable,2026-11-05,x,3
+9,rating agency / keeps outlook / stable,2026-11-05,youtube,1
+9,rating agency / keeps outlook / stable,2026-11-06,telegram,1
+9,rating agency / keeps outlook / stable,2026-11-06,x,1
+9,rating agency / keeps outlook / stable,2026-11-06,youtube,1
+9,rating agency / keeps outlook / stable,2026-11-07,telegram,1
+9,rating agency / keeps outlook / stable,2026-11-07,x,1
+9,rating agency / keeps outlook / stable,2026-11-07,youtube,3
+4,like owes / app seconds / refreshing,2026-11-01,telegram,1
+4,like owes / app seconds / refreshing,2026-11-01,x,4
+4,like owes / app seconds / refreshing,2026-11-01,youtube,2
+4,like owes / app seconds / refreshing,2026-11-02,x,2
+4,like owes / app seconds / refreshing,2026-11-02,youtube,3
+4,like owes / app seconds / refreshing,2026-11-03,telegram,2
+4,like owes / app seconds / refreshing,2026-11-03,x,7
+4,like owes / app seconds / refreshing,2026-11-03,youtube,2
+4,like owes / app seconds / refreshing,2026-11-04,telegram,2
+4,like owes / app seconds / refreshing,2026-11-04,x,2
+4,like owes / app seconds / refreshing,2026-11-04,youtube,3
+4,like owes / app seconds / refreshing,2026-11-05,telegram,2
+4,like owes / app seconds / refreshing,2026-11-05,x,1
+4,like owes / app seconds / refreshing,2026-11-05,youtube,1
+4,like owes / app seconds / refreshing,2026-11-06,telegram,2
+4,like owes / app seconds / refreshing,2026-11-06,youtube,2
+4,like owes / app seconds / refreshing,2026-11-07,telegram,1
+4,like owes / app seconds / refreshing,2026-11-07,x,2
+4,like owes / app seconds / refreshing,2026-11-07,youtube,2
+6,collapsing / balance / diet,2026-11-01,telegram,2
+6,collapsing / balance / diet,2026-11-01,x,2
+6,collapsing / balance / diet,2026-11-01,youtube,2
+6,collapsing / balance / diet,2026-11-02,x,2
+6,collapsing / balance / diet,2026-11-02,youtube,3
+6,collapsing / balance / diet,2026-11-03,telegram,3
+6,collapsing / balance / diet,2026-11-03,x,4
+6,collapsing / balance / diet,2026-11-03,youtube,3
+6,collapsing / balance / diet,2026-11-04,telegram,2
+6,collapsing / balance / diet,2026-11-04,x,3
+6,collapsing / balance / diet,2026-11-04,youtube,3
+6,collapsing / balance / diet,2026-11-05,telegram,1
+6,collapsing / balance / diet,2026-11-05,x,2
+6,collapsing / balance / diet,2026-11-06,x,2
+6,collapsing / balance / diet,2026-11-06,youtube,1
+6,collapsing / balance / diet,2026-11-07,telegram,1
+6,collapsing / balance / diet,2026-11-07,x,2
+6,collapsing / balance / diet,2026-11-07,youtube,3
+3,card weekend / ate / sorted,2026-11-01,telegram,2
+3,card weekend / ate / sorted,2026-11-01,x,2
+3,card weekend / ate / sorted,2026-11-01,youtube,1
+3,card weekend / ate / sorted,2026-11-02,telegram,1
+3,card weekend / ate / sorted,2026-11-02,x,2
+3,card weekend / ate / sorted,2026-11-02,youtube,2
+3,card weekend / ate / sorted,2026-11-03,telegram,4
+3,card weekend / ate / sorted,2026-11-03,x,3
+3,card weekend / ate / sorted,2026-11-03,youtube,2
+3,card weekend / ate / sorted,2026-11-04,telegram,1
+3,card weekend / ate / sorted,2026-11-04,x,1
+3,card weekend / ate / sorted,2026-11-04,youtube,1
+3,card weekend / ate / sorted,2026-11-05,telegram,5
+3,card weekend / ate / sorted,2026-11-05,x,2
+3,card weekend / ate / sorted,2026-11-05,youtube,1
+3,card weekend / ate / sorted,2026-11-06,telegram,2
+3,card weekend / ate / sorted,2026-11-06,x,1
+3,card weekend / ate / sorted,2026-11-06,youtube,2
+3,card weekend / ate / sorted,2026-11-07,telegram,2
+3,card weekend / ate / sorted,2026-11-07,x,1
+3,card weekend / ate / sorted,2026-11-07,youtube,2
+2,just / twist / money lol,2026-11-01,telegram,2
+2,just / twist / money lol,2026-11-01,x,1
+2,just / twist / money lol,2026-11-01,youtube,2
+2,just / twist / money lol,2026-11-02,x,2
+2,just / twist / money lol,2026-11-02,youtube,1
+2,just / twist / money lol,2026-11-03,telegram,2
+2,just / twist / money lol,2026-11-03,x,3
+2,just / twist / money lol,2026-11-03,youtube,4
+2,just / twist / money lol,2026-11-04,telegram,2
+2,just / twist / money lol,2026-11-04,x,2
+2,just / twist / money lol,2026-11-04,youtube,1
+2,just / twist / money lol,2026-11-05,telegram,2
+2,just / twist / money lol,2026-11-05,x,4
+2,just / twist / money lol,2026-11-05,youtube,2
+2,just / twist / money lol,2026-11-06,x,3
+2,just / twist / money lol,2026-11-06,youtube,1
+2,just / twist / money lol,2026-11-07,telegram,2
+2,just / twist / money lol,2026-11-07,x,1
+2,just / twist / money lol,2026-11-07,youtube,2
+10,app guess / saving / money today,2026-11-01,telegram,3
+10,app guess / saving / money today,2026-11-01,x,2
+10,app guess / saving / money today,2026-11-02,telegram,3
+10,app guess / saving / money today,2026-11-02,youtube,1
+10,app guess / saving / money today,2026-11-03,x,3
+10,app guess / saving / money today,2026-11-03,youtube,5
+10,app guess / saving / money today,2026-11-04,telegram,1
+10,app guess / saving / money today,2026-11-04,youtube,3
+10,app guess / saving / money today,2026-11-05,telegram,3
+10,app guess / saving / money today,2026-11-05,x,2
+10,app guess / saving / money today,2026-11-05,youtube,3
+10,app guess / saving / money today,2026-11-06,telegram,3
+10,app guess / saving / money today,2026-11-06,youtube,2
+10,app guess / saving / money today,2026-11-07,telegram,2
+10,app guess / saving / money today,2026-11-07,x,3
+7,savings / don / safu,2026-11-03,x,4
+7,savings / don / safu,2026-11-04,x,7
+7,savings / don / safu,2026-11-05,x,9
+7,savings / don / safu,2026-11-06,x,10
+7,savings / don / safu,2026-11-07,x,7
+8,goes keeping / grandma / mattress,2026-11-01,telegram,1
+8,goes keeping / grandma / mattress,2026-11-01,x,3
+8,goes keeping / grandma / mattress,2026-11-01,youtube,1
+8,goes keeping / grandma / mattress,2026-11-02,telegram,1
+8,goes keeping / grandma / mattress,2026-11-02,x,3
+8,goes keeping / grandma / mattress,2026-11-02,youtube,2
+8,goes keeping / grandma / mattress,2026-11-03,telegram,1
+8,goes keeping / grandma / mattress,2026-11-03,x,2
+8,goes keeping / grandma / mattress,2026-11-03,youtube,1
+8,goes keeping / grandma / mattress,2026-11-04,telegram,1
+8,goes keeping / grandma / mattress,2026-11-04,x,3
+8,goes keeping / grandma / mattress,2026-11-05,telegram,1
+8,goes keeping / grandma / mattress,2026-11-05,x,2
+8,goes keeping / grandma / mattress,2026-11-05,youtube,1
+8,goes keeping / grandma / mattress,2026-11-06,x,4
+8,goes keeping / grandma / mattress,2026-11-06,youtube,1
+8,goes keeping / grandma / mattress,2026-11-07,telegram,1
+8,goes keeping / grandma / mattress,2026-11-07,x,2
+8,goes keeping / grandma / mattress,2026-11-07,youtube,2
